@@ -1,8 +1,13 @@
 # BeamNG.Earth French Scenery Large Expansion
 
-[**Download the Windows ZIP**](https://github.com/wyo-backroads/Beamng.Earth-French-Scenery-Large-Expansion/releases/download/v1.0.0/BeamNG.Earth-French-Scenery-Large-Expansion-1.0.0.zip) · [Release page](https://github.com/wyo-backroads/Beamng.Earth-French-Scenery-Large-Expansion/releases/tag/v1.0.0)
+[**Download the Windows ZIP**](https://github.com/wyo-backroads/Beamng.Earth-French-Scenery-Large-Expansion/releases/download/v1.0.1/BeamNG.Earth-French-Scenery-Large-Expansion-1.0.1.zip) · [Release page](https://github.com/wyo-backroads/Beamng.Earth-French-Scenery-Large-Expansion/releases/tag/v1.0.1)
 
-French Scenery Large Expansion **v1.0.0** runs on **BeamNG.Earth 1.10.1-beta**. It expands French road signs, destination boards, roadside props, and regional buildings across metropolitan France, including Corsica.
+The **1.0.1 Hot Fix** for French Scenery Large Expansion runs on **BeamNG.Earth 1.10.1-beta**. It expands French road signs, destination boards, roadside props, and regional buildings across metropolitan France, including Corsica.
+
+## Changes in 1.0.1 Hot Fix
+
+- **Automatic road-tile recovery.** When a scenery batch fails, the server can finish the tile with its road geometry and collision, then retry the missing scenery in the background. This includes the road-loading fixes for La Tour-du-Pin and Marseille.
+- **Correct apostrophes on road signs.** The A16 service-area board at Marck now reads **Aire d’Offekerque**. The same fix applies to other generated sign names.
 
 ## Launch on Windows
 
@@ -22,4 +27,4 @@ Both launchers use the same installed BeamNG.Earth mod when they point to the sa
 
 To restore the French scenery, close the game and official launcher, then run `tester_france.bat` again from the extracted French folder. Keep that folder so you can switch back.
 
-[French build source](https://github.com/wyo-backroads/BeamNG.Earth/tree/bf91e7cbf84140092acd60b58ce7ed42c5d40825) · [Official BeamNG.Earth 1.10.1-beta](https://github.com/TecnaGamer/BeamNG.Earth/releases/tag/v1.10.1-beta)
+[French build source](https://github.com/wyo-backroads/BeamNG.Earth/tree/85923000af705789452a1d46683242e748692c4c) · [Official BeamNG.Earth 1.10.1-beta](https://github.com/TecnaGamer/BeamNG.Earth/releases/tag/v1.10.1-beta)
