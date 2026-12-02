@@ -1,30 +1,33 @@
 # BeamNG.Earth French Scenery Large Expansion
 
-[**Download the Windows ZIP**](https://github.com/wyo-backroads/Beamng.Earth-French-Scenery-Large-Expansion/releases/download/v1.0.1/BeamNG.Earth-French-Scenery-Large-Expansion-1.0.1.zip) · [Release page](https://github.com/wyo-backroads/Beamng.Earth-French-Scenery-Large-Expansion/releases/tag/v1.0.1)
+[**Download the Windows ZIP**](https://github.com/wyo-backroads/Beamng.Earth-French-Scenery-Large-Expansion/releases/download/v1.0.2/BeamNG.Earth-French-Scenery-Large-Expansion-1.0.2.zip) · [Release page](https://github.com/wyo-backroads/Beamng.Earth-French-Scenery-Large-Expansion/releases/tag/v1.0.2)
 
-The **1.0.1 Hot Fix** for French Scenery Large Expansion runs on **BeamNG.Earth 1.10.1-beta**. It expands French road signs, destination boards, roadside props, and regional buildings across metropolitan France, including Corsica.
+## Changes in 1.0.2
 
-## Changes in 1.0.1 Hot Fix
+**French Scenery Large Expansion 1.0.2** runs on **BeamNG.Earth 1.10.1-beta**.
 
-- **Automatic road-tile recovery.** When a scenery batch fails, the server can finish the tile with its road geometry and collision, then retry the missing scenery in the background. This includes the road-loading fixes for La Tour-du-Pin and Marseille.
-- **Correct apostrophes on road signs.** The A16 service-area board at Marck now reads **Aire d’Offekerque**. The same fix applies to other generated sign names.
+- **Earlier road signs.** Ready sign tiles get priority along the direction you’re driving. The game also prioritizes nearby sign meshes within its existing streaming budget. Storefront signs can appear as soon as their verified building façades are drawn.
+- **Round straw bales all year.** Selected French cereal fields stay harvested and show round straw bales in every season. For an example, start on Rue de Wisques near Leulinghem at **50.7171765, 2.1869934** and look east across the field.
+- **More farm and town props.** Tractors, hay trailers, square bales, milk churns, covered firewood, dumpsters, and storefront displays now appear in suitable locations. Café seating uses mapped café locations when there’s room to place it.
+- **More French business signs.** The bundled French catalog has 80 fictional names per business category. Enable **Town names on French business signs** under **BeamNG.Earth Settings → World** to show a mapped town name where available.
+- **Better church proportions.** Windows and steeples scale with the body of the building on the procedural French church models.
+- **Less work per sign tile.** Cached sign-generation replays used 39% less CPU time across 35 Calais tiles and 21% less across nine Nîmes tiles, with identical sign meshes. In-game performance on low-memory PCs still needs testing.
+
+![Round straw bale with a rolled spiral end](docs/round-straw-bale.jpg)
 
 ## Launch on Windows
 
 1. Close BeamNG.drive and any running BeamNG.Earth launcher or server.
-2. Download the Windows ZIP above, choose **Extract All**, and open the extracted folder containing `tester_france.bat`.
-3. Double-click `tester_france.bat` and follow the on-screen prompts. If asked, select your active BeamNG.drive user folder and confirm that you want to replace the installed BeamNG.Earth mod.
-4. When the server is ready, leave its window open. Start BeamNG.drive and choose **Freeroam → BeamNG.Earth**.
+2. Download the Windows ZIP, choose **Extract All**, and open the extracted folder containing `tester_france.bat`.
+3. Double-click `tester_france.bat` and follow the on-screen prompts. Select your active BeamNG.drive user folder if asked.
+4. Leave the server window open, start BeamNG.drive, and choose **Freeroam → BeamNG.Earth**.
 
-If setup reports that Python is missing, install Python 3.10 or later with **Add Python to PATH** selected, then run the batch file again. [Download Python](https://www.python.org/downloads/)
+If setup reports that Python is missing, install Python 3.10 or later with **Add Python to PATH** selected and run the batch file again. [Download Python](https://www.python.org/downloads/)
 
-## Switching between the French and official launchers
+## Switching between launchers
 
-Both launchers use the same installed BeamNG.Earth mod when they point to the same BeamNG.drive user folder.
+Both launchers install to the BeamNG.drive user folder you choose. The French launcher installs this expansion and replaces the current BeamNG.Earth mod. Running the official TecnaGamer launcher automatically replaces the installed French pack with its official build when both use the same user folder. To switch back, close the game and the official launcher, then run `tester_france.bat` again from the extracted French folder.
 
-- **French Scenery launcher (`tester_france.bat`)** uses the server and mod bundled in this ZIP and starts the server with the French scenery settings enabled. It installs the French build and replaces your current BeamNG.Earth mod in the game.
-- **Official TecnaGamer launcher** uses its own server and mod. On a normal launch, it automatically replaces the installed French mod with the official build, even if both show the same version number. The official launcher separately offers updates from TecnaGamer’s release channel.
+The French expansion includes its own edition of Business Signs. Disable the standalone Business Signs mod in Mods Manager if it’s installed.
 
-To restore the French scenery, close the game and official launcher, then run `tester_france.bat` again from the extracted French folder. Keep that folder so you can switch back.
-
-[French build source](https://github.com/wyo-backroads/BeamNG.Earth/tree/85923000af705789452a1d46683242e748692c4c) · [Official BeamNG.Earth 1.10.1-beta](https://github.com/TecnaGamer/BeamNG.Earth/releases/tag/v1.10.1-beta)
+[French build source](https://github.com/wyo-backroads/BeamNG.Earth/tree/b9f2ab50fd9ec2fcd6f634a6f167852c738e1d86) · [Official BeamNG.Earth 1.10.1-beta](https://github.com/TecnaGamer/BeamNG.Earth/releases/tag/v1.10.1-beta)
